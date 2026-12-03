@@ -1,70 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
+    <title>My Portfolio(Assignment 3)</title>
+    <link rel="stylesheet" href="style1.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio(Assignment 1)</title>
 </head>
-<body>
-    <h1>Ojashvi</h1>
-    <ul>
-        <li><a href="./about.html">About</a></li>
-        <li><a href="./project.html">Projects</a></li>
-        <li><a href="./contact.html">Contact</a></li>
-    </ul>
-    <h2>Welcome To My Portfolio</h2>
-    <h4>Hello! I am a web development student. This is my personal portfolio website.</h4>
-    <h2>About Me</h2>
-    <img src="https://i.pinimg.com/236x/26/e5/3c/26e53cac1e2343b208605fb76d937d82.jpg" alt="Break">
-    <h4>I am passionate about learning web development and building creative projects</h4>
-    <h2>My Projects</h2>
-    <ul>
-        <li><b>Portfolio Website:</b> A personal one-page website to showcase your bio, skills and contact details.</li>
-        <li><b>Medium cl clone:</b>A simple blog layout that looks like medium, built only with HTML and CSS.</li>
-        <li><b>Birthday Form:</b> A creative greeting card webpage designed with HTML structure ad CSS styling.</li> 
-        <li><b>User Form:</b> A form webpage with fields like name,email and message for practicing form handling.</li>
-    </ul>
-    <h2>Technical Skills</h2>
-    <table border="1">
-            <thead>
-                <tr>
-                    <th>Skill</th>
-                    <th>Level</th>
-                </tr>
-            </thead>
 
-            <tbody>
-                <tr>
-                    <td>HTML</td>
-                    <td>Beginner</td>
-                </tr>
-                <tr>
-                    <td>CSS</td>
-                    <td>Beginner</td>
-                </tr>
-                <tr>
-                    <td>JavaScript</td>
-                    <td>Learning</td>
-                </tr>
-            </tbody>
-        </table>
-    <h2>Contact Me</h2>
-    <form action="">
-        <div>
-            <label for="Fullname">Fullname:</label>
-            <input type="text" placeholder="Enter your Fullname" id="name" name="fullname" autofocus>
-        </div>
-        <div>
-            <label for="Email">Email:</label>
-            <input type="email" placeholder="Enter your email" id="email" name="email">
-        </div>
-        <div>
-            <label for="Message">Message:</label>
-            <input type="text" placeholder="Enter your Message" id="message" name="message">
-        </div>
-        <div>
-            <button type="submit">Send</button>
-        </div>
-    </form>
+<body id="top">
+    <header>
+        <h2>My Portfolio</h2>
+        <nav><a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a></nav></header>
+
+    <section class="hero"><div class="intro">
+            <h1>Hi, I am</h1>
+            <h2>Full Stack Developer</h2>
+            <p>Building modern web applications with MERN stack.</p></div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>Hello! My name is Ojashvi Yadav, and I am currently learning web development.
+            This is my first portfolio website where I showcase my passion for
+            creating interactive and responsive web pages. I am a student at
+            KR Mangalam University, pursuing a B.Tech degree, and I am deeply
+            interested in technology and coding. I love exploring new skills
+            every day, and I always aim to improve my knowledge in the field
+            of web development.</p></section>
+
+    <section class="skills" id="skills">
+        <h2>My Skills</h2>
+        <div class="skill-container">
+            <div class="skill">
+                <h3>HTML</h3>
+                <p>Beginner</p></div>
+
+            <div class="skill">
+                <h3>CSS</h3>
+                <p>Beginner</p></div>
+
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <p>Learning</p></div></div>
+            </section>
+    <section class="projects" id="projects">
+        <h2>My Projects</h2>
+        <div class="project-container">
+            
+            <div class="project">
+                <h3>Project 1</h3>
+                <p>A simple HTML & CSS webpage.</p></div>
+
+            <div class="project">
+                <h3>Project 2</h3>
+                <p>Another awesome mini project.</p></div></div>
+            </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+        <form><label>Name:</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Message:</label>
+            <textarea rows="3" placeholder="Write your message"></textarea>
+            <button type="submit">Send</button></form>
+
+    </section>
+    <footer>
+    <p>© 2026 Ojashvi yadav. All rights reserved.</p>
+    </footer>
+
+    <a href="#top" class="back">↑ Back to Top</a>
+
 </body>
 </html>
